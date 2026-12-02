@@ -6,17 +6,18 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **1** | 0 | 1 | 0 | `2026-11-03` |
+| **2** | 0 | 2 | 0 | `2026-12-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (1)
+### DSA (2)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Infix to Postfix Conversion](./DSA/Stack-Queue/infix-to-postfix-conversion) | [CPP](./DSA/Stack-Queue/infix-to-postfix-conversion/solution.cpp) | 🟡 Medium | `Stack-Queue` | `2026-11-03` |
+| 0002 | [Longest Substring Without Repeating Characters](./DSA/Sliding-Window/longest-substring-without-repeating-characters) | [CPP](./DSA/Sliding-Window/longest-substring-without-repeating-characters/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
 
 ---
 
