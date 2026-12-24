@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **4** | 1 | 3 | 0 | `2026-12-24` |
+| **5** | 2 | 3 | 0 | `2026-12-24` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (4)
+### DSA (5)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -20,6 +20,7 @@
 | 0002 | [Inorder Traversal](./DSA/Trees/inorder-traversal) | [CPP](./DSA/Trees/inorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
 | 0003 | [Longest Substring Without Repeating Characters](./DSA/Sliding-Window/longest-substring-without-repeating-characters) | [CPP](./DSA/Sliding-Window/longest-substring-without-repeating-characters/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
 | 0004 | [Max Consecutive Ones III](./DSA/Sliding-Window/max-consecutive-ones-iii) | [CPP](./DSA/Sliding-Window/max-consecutive-ones-iii/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
+| 0005 | [Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
 
 ---
 
