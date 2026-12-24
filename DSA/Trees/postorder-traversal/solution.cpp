@@ -20,17 +20,17 @@
 
 class Solution {
     private:
-    void postorder(TreeNode* root, vector<int>& ans)
+    void postorder1(TreeNode* root, vector<int>& ans)
     {
        if(root == NULL) return;
-       postorder(root->left,ans);
-       postorder(root->right,ans);
+       postorder1(root->left,ans);
+       postorder1(root->right,ans);
        ans.push_back(root->data); 
     }
 public:
     vector<int> postorder(TreeNode* root) {
         vector<int> ans;
-        postorder(root,ans);
+        postorder1(root,ans);
         return ans;
     }
 };
