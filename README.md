@@ -6,22 +6,23 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **6** | 3 | 3 | 0 | `2026-12-24` |
+| **7** | 3 | 4 | 0 | `2026-12-28` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (6)
+### DSA (7)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [Infix to Postfix Conversion](./DSA/Stack-Queue/infix-to-postfix-conversion) | [CPP](./DSA/Stack-Queue/infix-to-postfix-conversion/solution.cpp) | 🟡 Medium | `Stack-Queue` | `2026-11-03` |
 | 0002 | [Inorder Traversal](./DSA/Trees/inorder-traversal) | [CPP](./DSA/Trees/inorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
-| 0003 | [Longest Substring Without Repeating Characters](./DSA/Sliding-Window/longest-substring-without-repeating-characters) | [CPP](./DSA/Sliding-Window/longest-substring-without-repeating-characters/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
-| 0004 | [Max Consecutive Ones III](./DSA/Sliding-Window/max-consecutive-ones-iii) | [CPP](./DSA/Sliding-Window/max-consecutive-ones-iii/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
-| 0005 | [Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
-| 0006 | [Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
+| 0003 | [Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
+| 0004 | [Longest Substring Without Repeating Characters](./DSA/Sliding-Window/longest-substring-without-repeating-characters) | [CPP](./DSA/Sliding-Window/longest-substring-without-repeating-characters/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
+| 0005 | [Max Consecutive Ones III](./DSA/Sliding-Window/max-consecutive-ones-iii) | [CPP](./DSA/Sliding-Window/max-consecutive-ones-iii/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
+| 0006 | [Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
+| 0007 | [Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
 
 ---
 
