@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **8** | 3 | 5 | 0 | `2026-12-28` |
+| **9** | 3 | 6 | 0 | `2026-12-28` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (8)
+### DSA (9)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -21,9 +21,10 @@
 | 0003 | [Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
 | 0004 | [Longest Substring Without Repeating Characters](./DSA/Sliding-Window/longest-substring-without-repeating-characters) | [CPP](./DSA/Sliding-Window/longest-substring-without-repeating-characters/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
 | 0005 | [Max Consecutive Ones III](./DSA/Sliding-Window/max-consecutive-ones-iii) | [CPP](./DSA/Sliding-Window/max-consecutive-ones-iii/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
-| 0006 | [Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
-| 0007 | [Pre, Post, Inorder in one traversal](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal) | [CPP](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
-| 0008 | [Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
+| 0006 | [Maximum Depth in BT](./DSA/Trees/maximum-depth-in-bt) | [CPP](./DSA/Trees/maximum-depth-in-bt/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
+| 0007 | [Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
+| 0008 | [Pre, Post, Inorder in one traversal](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal) | [CPP](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
+| 0009 | [Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
 
 ---
 
