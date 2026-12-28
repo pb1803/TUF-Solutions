@@ -6,25 +6,26 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **9** | 3 | 6 | 0 | `2026-12-28` |
+| **10** | 3 | 7 | 0 | `2026-12-28` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (9)
+### DSA (10)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [Infix to Postfix Conversion](./DSA/Stack-Queue/infix-to-postfix-conversion) | [CPP](./DSA/Stack-Queue/infix-to-postfix-conversion/solution.cpp) | 🟡 Medium | `Stack-Queue` | `2026-11-03` |
-| 0002 | [Inorder Traversal](./DSA/Trees/inorder-traversal) | [CPP](./DSA/Trees/inorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
-| 0003 | [Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
-| 0004 | [Longest Substring Without Repeating Characters](./DSA/Sliding-Window/longest-substring-without-repeating-characters) | [CPP](./DSA/Sliding-Window/longest-substring-without-repeating-characters/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
-| 0005 | [Max Consecutive Ones III](./DSA/Sliding-Window/max-consecutive-ones-iii) | [CPP](./DSA/Sliding-Window/max-consecutive-ones-iii/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
-| 0006 | [Maximum Depth in BT](./DSA/Trees/maximum-depth-in-bt) | [CPP](./DSA/Trees/maximum-depth-in-bt/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
-| 0007 | [Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
-| 0008 | [Pre, Post, Inorder in one traversal](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal) | [CPP](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
-| 0009 | [Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
+| 0001 | [Check if two trees are identical or not](./DSA/Trees/check-if-two-trees-are-identical-or-not) | [CPP](./DSA/Trees/check-if-two-trees-are-identical-or-not/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
+| 0002 | [Infix to Postfix Conversion](./DSA/Stack-Queue/infix-to-postfix-conversion) | [CPP](./DSA/Stack-Queue/infix-to-postfix-conversion/solution.cpp) | 🟡 Medium | `Stack-Queue` | `2026-11-03` |
+| 0003 | [Inorder Traversal](./DSA/Trees/inorder-traversal) | [CPP](./DSA/Trees/inorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
+| 0004 | [Level Order Traversal](./DSA/Trees/level-order-traversal) | [CPP](./DSA/Trees/level-order-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
+| 0005 | [Longest Substring Without Repeating Characters](./DSA/Sliding-Window/longest-substring-without-repeating-characters) | [CPP](./DSA/Sliding-Window/longest-substring-without-repeating-characters/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
+| 0006 | [Max Consecutive Ones III](./DSA/Sliding-Window/max-consecutive-ones-iii) | [CPP](./DSA/Sliding-Window/max-consecutive-ones-iii/solution.cpp) | 🟡 Medium | `Sliding-Window` | `2026-12-02` |
+| 0007 | [Maximum Depth in BT](./DSA/Trees/maximum-depth-in-bt) | [CPP](./DSA/Trees/maximum-depth-in-bt/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
+| 0008 | [Postorder Traversal](./DSA/Trees/postorder-traversal) | [CPP](./DSA/Trees/postorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
+| 0009 | [Pre, Post, Inorder in one traversal](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal) | [CPP](./DSA/Trees/pre%252c-post%252c-inorder-in-one-traversal/solution.cpp) | 🟡 Medium | `Trees` | `2026-12-28` |
+| 0010 | [Preorder Traversal](./DSA/Trees/preorder-traversal) | [CPP](./DSA/Trees/preorder-traversal/solution.cpp) | 🟢 Easy | `Trees` | `2026-12-24` |
 
 ---
 
